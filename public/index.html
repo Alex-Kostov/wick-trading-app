@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Wick</title>
+    <meta name="description" content="Wick is a practice stock trading app built with React Native. Invented companies, mock prices, no real money." />
+    <meta name="theme-color" content="#0C1214" />
+    <meta name="color-scheme" content="dark light" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wick, a practice trading app" />
+    <meta property="og:description" content="Built with React Native. Invented companies, mock prices, no real money." />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/canvaskit.wasm" as="fetch" type="application/wasm" crossorigin />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background-color: #0c1214;
+      }
+      @media (prefers-color-scheme: light) {
+        body {
+          background-color: #f4f6f5;
+        }
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        height: 100dvh;
+        flex: 1;
+      }
+      input {
+        outline: none;
+      }
+      :focus-visible {
+        outline: 2px solid #ffb938;
+        outline-offset: 2px;
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+      * {
+        scrollbar-width: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Wick needs JavaScript to run.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
