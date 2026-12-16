@@ -1,5 +1,7 @@
 # Wick
 
+**[Try it live](https://wick-trading-app-demo-wt1g.vercel.app)** in your browser, on a computer or a phone.
+
 A practice stock trading app for Android, iOS and the web, built with React Native. You start with
 $25,000 of pretend money, watch live candlestick charts, and place market and limit orders. The
 companies are invented and the prices are generated on the device. There is no server and no real money.
